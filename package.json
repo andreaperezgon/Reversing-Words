@@ -1,0 +1,16 @@
+{
+  "name": "reversing-words",
+  "version": "1.0.0",
+  "description": "",
+  "main": "reverseWords.js",
+  "devDependencies": {
+    "vitest": "^4.1.9"
+  },
+  "scripts": {
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}

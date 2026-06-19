@@ -1,18 +1,14 @@
-const { describe, test, expect } = require("vitest");
-const reverseWords = require("./reverseWords");
+import { describe, test, expect } from "vitest";
+import reverseWords from "./reverseWords.js";
 
 describe("reverseWords", () => {
 
   test("invierte dos palabras", () => {
-    expect(
-      reverseWords("Hello World")
-    ).toBe("World Hello");
+    expect(reverseWords("Hello World")).toBe("World Hello");
   });
 
   test("mantiene puntuacion", () => {
-    expect(
-      reverseWords("Hi There.")
-    ).toBe("There. Hi");
+    expect(reverseWords("Hi There.")).toBe("There. Hi");
   });
 
   test("elimina espacios exteriores", () => {
@@ -28,9 +24,11 @@ describe("reverseWords", () => {
   });
 
   test("cadena vacia", () => {
-    expect(
-      reverseWords("")
-    ).toBe("");
+    expect(reverseWords("")).toBe("");
+  });
+
+  test("solo espacios", () => {
+    expect(reverseWords("      ")).toBe("");
   });
 
 });

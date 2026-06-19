@@ -10,4 +10,4 @@ function reverseWords(texto) {
     .join(" ");
 }
 
-module.exports = reverseWords;
+export default reverseWords;
